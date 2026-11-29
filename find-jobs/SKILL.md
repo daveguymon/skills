@@ -30,7 +30,7 @@ Apply the candidate profile and saved preferences. Ask about missing constraints
 Combine Engineering Manager and Senior Engineering Manager title variants with people-leadership terms, allowing for equivalent wording in job descriptions.
 
 ### 3. Find recent listings
-Search relevant job boards and employer career pages within the requested recency window. Prefer direct employer listings when available.
+Search Google Jobs, relevant job boards, and employer career pages within the requested recency window. In Google, search for the role with the desired location (or “work from home” for remote roles), open the Jobs results, and use relevant filters such as location and work-from-home. Expand the results beyond the initial list. Ignore any result labeled “Ad.” To reach a specific job site, select a job and use that site's link under “Apply.” Prefer direct employer listings when available.
 
 ### 4. Verify each listing
 Confirm that the role is active, check title and location eligibility, and record its posting date. Distinguish an original posting date from a repost or update date when possible.
@@ -70,6 +70,7 @@ Rank roles by the strength and breadth of evidence in the listing. Prefer specif
 
 - Prioritize postings published within the 48 hours before the search. Treat this as a rolling window, not the current and previous calendar days.
 - Search official company career pages and their applicant-tracking systems, plus trusted job boards. Prefer the employer’s own listing when it is available.
+- Use Google Jobs as a discovery source, not as proof that a listing is fresh or a top-ranked match. Results may be ordered by relevance and personalized; verify each posting against its listing or employer source.
 - Verify each posting’s date from the listing or source page. Record the date as displayed and, when available, the time zone or exact timestamp.
 - Distinguish the original posting date from an update or repost date. An update alone does not establish that a job is newly posted.
 - Include a role in the fresh-postings results only when there is reasonable evidence it was posted within the 48-hour window. If the date is unavailable or ambiguous, mark it as unverified rather than presenting it as fresh.
